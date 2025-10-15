@@ -1,0 +1,6 @@
+Django>=5.0
+djangorestframework
+djangorestframework-simplejwt
+social-auth-app-django
+python-dotenv
+psycopg2-binary
